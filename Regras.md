@@ -10,5 +10,5 @@
 * Se o jogador decidir bater, outra carta é distribuída.
 * Se o jogador decidir parar, então o dealer revela sua carta escondida.
 * O dealer não tem autoridade para decidir se deve bater ou parar. A regra geral é que o dealer precisa continuar acertando mais cartas se a soma das cartas do dealer for menor que 17.
-* Assim que a soma das cartas do dealer for 17 ou mais, o dealer é obrigado a ficar de pé.
+* Assim que a soma das cartas do dealer for 17 ou mais, o dealer é obrigado a parar e mostrar as cartas.
 * De acordo com a soma final das cartas, o vencedor é decidido.
